@@ -1,0 +1,10 @@
+{
+  "is_online": true,
+  "bridge_url": "https://setup-accordingly-phase-tennis.trycloudflare.com",
+  "server_version": "1.2.0",
+  "features": [
+    "hongguo_vip",
+    "dramabox_vip"
+  ],
+  "updated_at": "2026-12-22 15:14:04"
+}
